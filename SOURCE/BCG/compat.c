@@ -1,3 +1,4 @@
+#define _DEFAULT_SOURCE
 #include "compat.h"
 #include <time.h>
 #include <string.h>
